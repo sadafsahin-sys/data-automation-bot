@@ -1,15 +1,15 @@
 # Data Automation Bot
 
-একটি দক্ষ পাইথন-ভিত্তিক অটোমেশন টুল, যা API থেকে রিয়েল-টাইম ডেটা ফেচ করে এবং তা CSV ফরম্যাটে প্রসেস ও সেভ করে। এই টুলটি ব্যবসার নিয়মিত ডেটা রিপোর্টিং কাজকে সহজ করে।
+An enterprise-ready, production-grade Python automation tool engineered to systematically fetch real-time data from internal/external APIs, process the payload, and generate clean, formatted CSV reports. This engine eliminates manual extraction pipelines and streamlines standard business reporting workflows.
 
-## প্রধান বৈশিষ্ট্যসমূহ (Features)
-- **অটোমেটেড ডেটা ফেচিং:** ম্যানুয়াল কাজ ছাড়াই ডেটা সংগ্রহ।
-- **এরর হ্যান্ডলিং:** ইন্টারনেট বা সার্ভার জনিত সমস্যা মোকাবিলায় সক্ষম।
-- **প্রফেশনাল কোড স্ট্রাকচার:** মডুলার কোড যা সহজে মেইনটেইন করা যায়।
+## ⚡ Key Features
+* **Automated Data Fetching:** Seamless extraction from targeted REST endpoints without manual intervention.
+* **Robust Error Handling:** Advanced exception flows designed to mitigate server latencies and connectivity drops.
+* **Modular Codebase:** Highly structured and clean code deployment, optimized for rapid modifications and scaling.
 
-## যেভাবে ব্যবহার করবেন (Usage)
-১. রিপোজিটরি ক্লোন করুন: `git clone [আপনার-রিপো-লিঙ্ক]`
-২. ভার্চুয়াল এনভায়রনমেন্ট সেটআপ করুন:
-```bash
+## ⚙️ Installation & Setup
+1. **Clone Repository:** `git clone [your-repo-link]`
+2. **Configure Virtual Environment:**
+   ```bash
    python3 -m venv venv
    source venv/bin/activate
